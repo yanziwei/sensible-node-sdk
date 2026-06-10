@@ -2,6 +2,7 @@
   "name": "@speakeasy-sdks/sensible",
   "version": "0.24.0",
   "author": "sensible",
+  "license": "MIT",
   "scripts": {
     "prepare": "tsc --build"
   },
